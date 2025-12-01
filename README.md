@@ -6,7 +6,7 @@
 
 Working on the Material color system in Chameleon made me want to try generating the whole palette from one color using pure CSS. The [Google Material package](https://github.com/material-foundation/material-theme-builder) causes UI shifts or a loading delay, so a pure CSS version skips all that. It's not perfectly accurate, but it's super close. Performance gang gang.
 
-## How to Use
+## How to Use?
 
 1. Pick your brand color:
 
@@ -31,6 +31,10 @@ Working on the Material color system in Chameleon made me want to try generating
 ```html
 <body data-theme="dark"></body>
 ```
+
+## How it Works?
+
+Check [generator.css](/src/assets/styles/_base/generator.css) file
 
 ## Resources
 
